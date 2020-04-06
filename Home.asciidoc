@@ -1,0 +1,72 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+== Create MyApplication
+
+```java
+import com.omnibpm.omnianalytics.OmniApplication;
+
+public class MyApplication extends OmniApplication {
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+    }
+}
+```
+
+
+
+== Manifests add permission
+
+```xml
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+```
+
+
+
+== Mainfests application
+
+```xml
+<application
+    android:name=".MyApplication"
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:networkSecurityConfig="@xml/network_security_config"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/AppTheme">
+    <activity android:name=".ThirdActivity"/>
+    <activity android:name=".NextActivity" />
+    <activity android:name=".MainActivity">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+</application>
+```
+
+
+
+== Activity initialization OmniAnalytics
+
+OmniAnalytics.setTrackingId("your_trackingID");
+
+```java
+import com.omnibpm.omnianalytics.OmniAnalytics;
+
+public class MainActivity extends AppCompatActivity{
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        OmniAnalytics.setTrackingId("OA-fece0556");
+        OmniAnalytics.getInstance(this);
+    }
+}
+```
