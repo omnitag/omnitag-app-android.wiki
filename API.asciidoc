@@ -268,9 +268,7 @@ spCheckout.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
 
 ```
 
-== Tracking open notification
-without OmniApplication
-
+== Tracking open notification without OmniApplication
 in your FirebaseMessagingService's onMessageReceived, use OmniAnalytics.getInstance(this).processRemoteMessage(remoteMessage) to get Intent object.
 ```java
 public class MyFirebaseMessagingService extends FirebaseMessagingService {
@@ -375,4 +373,20 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 
 }
 
+```
+
+call OmniAnalytics.getInstance(this).processIntent(intent) when you get intent object
+
+```java
+@Override
+protected void onNewIntent(Intent intent) {
+    super.onNewIntent(intent);
+    OmniAnalytics.getInstance(this).processIntent(intent);
+}
+
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    OmniAnalytics.getInstance(this).processIntent(getIntent());
+}
 ```
