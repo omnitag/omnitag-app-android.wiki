@@ -4,7 +4,7 @@ toc::[]
 
 
 == Download and import aar file
-https://github.com/omnitag/omnitag-app-android/blob/master/files/omnisegment-release.aar[omnisegment-release.aar]
+https://github.com/omnitag/omnitag-app-android/raw/master/files/omnisegment-release.aar[omnisegment-release.aar]
 
 Open Module Settings in your android project, and press `+` in Modules page, choose `Import .JAR/.AAR Package`, then Apply.
 
