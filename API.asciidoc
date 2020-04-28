@@ -387,6 +387,7 @@ protected void onNewIntent(Intent intent) {
 @Override
 protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
+    OmniAnalytics.setTrackingId("your tracking id;
     OmniAnalytics.getInstance(this).processIntent(getIntent());
 }
 ```
