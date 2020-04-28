@@ -2,7 +2,13 @@
 :toc-placement!:
 toc::[]
 
+
+== import .AAR package
+Open Module Settings in your android project, and press `+` in Modules page, choose `Import .JAR/.AAR Package`, then Apply.
+
+
 == build.gardle
+__ After you import aar file
 ```xml
 dependencies {
     implementation project(path: ':omnisegment-sample')
