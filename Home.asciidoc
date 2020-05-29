@@ -33,7 +33,7 @@ dependencies {
 
 == Create MyApplication
 
-__ 如果不需要追蹤切換頁面事件可略過
+_如果不需要追蹤切換頁面事件可略過_
 
 ```java
 import com.omnibpm.omnianalytics.OmniApplication;
@@ -50,7 +50,7 @@ public class MyApplication extends OmniApplication {
 
 == Mainfests application
 
-__ 如果不需要追蹤切換頁面事件可略過
+_如果不需要追蹤切換頁面事件可略過_
 
 ```xml
 <application
