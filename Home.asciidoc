@@ -13,7 +13,7 @@ Open Module Settings in your android project, and press `+` in Modules page, cho
 _After you import aar file_
 ```xml
 dependencies {
-    implementation project(path: ':omnisegment-sample')
+    implementation project(path: ':omnisegment-release')
     def retrofit_version = "2.5.0"
     implementation "com.squareup.retrofit2:retrofit:$retrofit_version"
     implementation "com.squareup.retrofit2:converter-gson:$retrofit_version"
