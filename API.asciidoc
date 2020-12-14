@@ -203,6 +203,7 @@ ArrayList < Product > arrayList = new ArrayList < > (Arrays.asList(product1, pro
 Bundle bundle = new Bundle();
 bundle.putString(OmniAnalytics.PayloadType.EVENT_ACTION, OmniAnalytics.EventActionType.PURCHASE);
 bundle.putFloat(OmniAnalytics.PayloadType.REVENUE, 20.20 f);
+bundle.putString(OmniAnalytics.PayloadType.TRANSACTION_ID, "ABC-12345");
 bundle.putSerializable(OmniAnalytics.DataType.PRODUCTS, arrayList);
 OmniAnalytics.getInstance(MainActivity.this).logEvent(OmniAnalytics.HitType.EVENT, bundle);
 ```
